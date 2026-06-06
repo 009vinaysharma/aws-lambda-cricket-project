@@ -49,8 +49,7 @@ def lambda_handler(event, context):
     // Call the function immediately when the script runs
     getApiData();
 </script>
-</html>
-     """
+</html>"""
      
     return {
         "statusCode": 200,
